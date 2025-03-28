@@ -17,6 +17,8 @@
 ### 1.2. Диаграмма классов Клиент
 ### 1.3. Диаграмма классов Использования
 2. UseCase
+![image](https://github.com/user-attachments/assets/cc70304a-e4d6-41e8-88c5-640534b39e0f)
+
 3. doxigen
 4. docker
 5. Стратегия тестирования
