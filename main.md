@@ -17,7 +17,7 @@
 
 ### 1.2. Диаграмма классов Клиент
 ### 1.3. Диаграмма классов Использования
-### 2. UseCase (драфт - схема в разработке)
+### 2. UseCase 
 <img width="539" alt="image" src="https://github.com/user-attachments/assets/0c03307f-a3a2-464b-9148-d1692366f336" />
 
 ### 3. doxigen
